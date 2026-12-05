@@ -1,1 +1,1 @@
-python macrecovery.py -b Mac-E43C1C25D4880AD6 -m 00000000000000000 download
+https://swcdn.apple.com/content/downloads/20/06/062-34032-A_4NQKPP7NYJ/rdsbqare86atoqg2lubskvr5tab2b49fsf/InstallAssistant.pkg
