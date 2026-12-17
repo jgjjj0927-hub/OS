@@ -1,3 +1,18 @@
    https://ru.files.fm/u/pptu6mt3k56ks7g4
       Ug3grWSA3G4lbCL
  set WEBRAT_ADMIN_PW=1232 && cargo run --release
+ warning: unused import: `http::HeaderMap`
+ --> src\build.rs:4:5
+  |
+4 |     http::HeaderMap,
+  |     ^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `webrat-server` (bin "webrat-server") generated 1 warning (run `cargo fix --bin "webrat-server" -p webrat-server` to apply 1 suggestion)
+    Finished `release` profile [optimized] target(s) in 0.39s
+     Running `target\release\webrat-server.exe`
+[server] listening on http://0.0.0.0:8080
+
+
+
