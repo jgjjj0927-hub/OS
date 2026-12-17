@@ -1,4 +1,1 @@
-   https://ru.files.fm/u/pptu6mt3k56ks7g4
-      Ug3grWSA3G4lbCL
- set WEBRAT_ADMIN_PW=1232 && cargo run --release
-cargo run --release --manifest-path server\Cargo.toml
+:8080/build/compile:1  Failed to load resource: the server responded with a status of 415 (Unsupported Media Type)
