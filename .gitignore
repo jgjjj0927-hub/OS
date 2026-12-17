@@ -1,5 +1,3 @@
    https://ru.files.fm/u/pptu6mt3k56ks7g4
       Ug3grWSA3G4lbCL
-C:\Users\User\webrat\server>WEBRAT_ADMIN_PW=1232 cargo run --release
-"WEBRAT_ADMIN_PW" не является внутренней или внешней
-командой, исполняемой программой или пакетным файлом.
+set WEBRAT_ADMIN_PW=1232 && cargo run --release
