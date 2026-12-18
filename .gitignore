@@ -1,5 +1,1 @@
-pub const C2_URL: &str = "http://192.168.0.176:8080";
-pub const WS_URL: &str = "ws://192.168.0.176:8080/ws";
-pub const API_KEY: &str = "1232";
-
-cargo build --release --target x86_64-pc-windows-gnu
+https://gpt-house.ru/otkrytye-modeli/minicpm5-2b/#requirements
