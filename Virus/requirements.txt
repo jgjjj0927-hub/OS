@@ -1,0 +1,13 @@
+
+cryptography>=42.0.0
+
+
+Flask>=3.0.0
+waitress>=3.0.0
+
+
+requests>=2.31.0
+
+
+pyinstaller>=6.0.0
+pyarmor>=8.0.0
